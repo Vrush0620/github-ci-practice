@@ -1,0 +1,34 @@
+name: My First CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Display welcome message
+        run: echo "Welcome to GitHub Actions CI Pipeline"
+
+      - name: Check README file
+        run: test -f README.md
+
+      - name: Display repository information
+        run: |
+          echo "Repository validation started"
+          echo "CI pipeline is running successfully"
+
+      - name: CI completed
+        run: echo "All validation steps passed"
