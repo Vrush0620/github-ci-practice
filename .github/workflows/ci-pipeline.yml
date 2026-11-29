@@ -1,4 +1,4 @@
-name: My First CI Pipeline
+name: My First Ci Pipeline
 
 on:
   push:
@@ -32,3 +32,9 @@ jobs:
 
       - name: CI completed
         run: echo "All validation steps passed"
+
+      - name: Validate workflow file
+        run: test -f .github/workflows/ci-pipeline.yml
+
+      - name: Display current branch
+        run: echo "Workflow is running for $GITHUB_REF"
