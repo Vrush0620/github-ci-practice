@@ -1,4 +1,4 @@
-name: My First Ci Pipeline
+name: My First Ci Pipeline.
 
 on:
   push:
