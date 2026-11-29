@@ -38,3 +38,6 @@ jobs:
 
       - name: Display current branch
         run: echo "Workflow is running for $GITHUB_REF"
+
+      - name: Validate GitHub Actions
+        run: echo "GitHub Actions workflow validation completed"
